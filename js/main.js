@@ -21,36 +21,36 @@
   const projects = {
     agritwin: {
       kicker: 'CASE FILE / 001 · AGRICULTURAL SYSTEMS',
-      overline: 'CONCEPT / SYSTEM ARCHITECTURE',
+      overline: 'TEAM PROJECT / OCT 2026',
       title: 'AgriTwin',
-      summary: 'A national-scale multi-agent digital-twin concept for more climate-resilient agricultural supply-chain decisions.',
+      summary: 'A multi-agent agricultural supply chain prototype for six stakeholder roles.',
       problem: 'Agricultural supply chains involve coupled decisions around harvest timing, cold storage, routes, market conditions and climate risk. Optimizing one piece in isolation can push cost or waste into another part of the system.',
-      approach: 'Explore a cooperating set of agents for harvesting, cold-chain allocation, logistics, market intelligence, climate risk and equity. The concept treats decisions as connected constraints, not independent features.',
-      status: 'Research and architecture concept in development. The contribution represented here is the problem framing and multi-agent system direction; a complete deployed system and its target outcomes are not claimed.',
-      stack: 'Proposed direction: Python / PyTorch, graph modelling, event-driven data flows, analytical dashboards, containers and orchestration. These are planned or explored components, not a claim that the full stack is deployed.',
-      honesty: 'Status note: this is a concept and system-design effort. Performance targets in early planning are goals to evaluate, not measured results.'
+      approach: 'Route questions about harvest dates, climate risk, market prices and transport to specialist agents. A coordinator combines their answers.',
+      status: 'I led the team building the web platform. The system separates assistant sessions by user, role and browser session.',
+      stack: 'Python, FastAPI, PostgreSQL, JWT authentication and JavaScript.',
+      honesty: 'Market data is dated. Route estimates depend on external services and assumptions about vehicle costs.'
     },
     krishiment: {
       kicker: 'CASE FILE / 002 · RURAL DIGITAL SERVICES',
-      overline: 'PRODUCT CONCEPT / COORDINATION',
+      overline: 'TEAM PROJECT / NOV 2025',
       title: 'Krishiment',
-      summary: 'A farmer-first digital platform concept for coordinating agricultural labour needs and local worker availability.',
+      summary: 'A web platform for farmers and agricultural workers.',
       problem: 'Finding the right people for time-sensitive agricultural work can be fragmented. The product question is how to make tasks, location, availability and trust easier to coordinate without making the workflow harder for the people using it.',
-      approach: 'Frame two clear sides of the marketplace: farmers posting work and workers finding relevant opportunities. Location and availability are core parts of the matching idea, with usability and access treated as product requirements.',
-      status: 'Product concept and planned platform direction. This page visualizes the intended matching model; it does not claim a live marketplace, active user base or completed production deployment.',
-      stack: 'Proposed architecture explored: React Native / React, Django, a relational or document database, Socket.IO, maps integration and cloud hosting. Validate the final stack against the implementation before launch.',
-      honesty: 'Status note: the visual is an explanatory system model, not a screenshot of a shipped application.'
+      approach: 'Farmers post vacancies. Workers filter listings and contact farmers to discuss the job.',
+      status: 'I led the development team for this agricultural hiring project.',
+      stack: 'React, Django, Python and MySQL.',
+      honesty: 'The diagram illustrates the product workflow.'
     },
     isl: {
       kicker: 'CASE FILE / 003 · COMPUTER VISION',
-      overline: 'TEAM PROJECT / SEPT 2025',
+      overline: 'TEAM PROJECT / FEB 2026',
       title: 'Indian Sign Language Detector',
       summary: 'A real-time gesture recognition system that uses computer vision and machine learning to detect Indian Sign Language signs from a camera feed.',
       problem: 'Sign language is a full language, yet most software cannot read it. Recognising gestures live means handling changing hands, lighting and backgrounds frame after frame.',
       approach: 'Python and OpenCV handle image processing and hand-gesture recognition, with machine learning turning what the camera sees into an ISL sign.',
-      status: 'Team project, September 2025. Role: team member, contributing to the real-time ISL gesture recognition system.',
+      status: 'I worked on the gesture recognition system as a member of the project team in February 2026.',
       stack: 'Python, OpenCV, machine learning, computer vision.',
-      honesty: 'Status note: details come from the résumé. No accuracy figures or dataset are stated, so none are claimed here. The artwork is an editorial illustration, not a screenshot.'
+      honesty: 'The illustration shows how camera frames become predictions. Performance on new signers still needs evaluation.'
     },
     'crop-model': {
       kicker: 'CASE FILE / 004 · APPLIED MACHINE LEARNING',

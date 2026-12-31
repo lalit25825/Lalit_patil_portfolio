@@ -15,7 +15,15 @@
 <meta property="og:title" content="Lalit Patil — Make complexity useful.">
 <meta property="og:description" content="AI &amp; Data Science student building multi-agent systems, computer vision and full-stack products.">
 <meta name="twitter:card" content="summary">
-</head>
+<style>
+.lab-samples{padding-block:4rem;color:#1a322d;background:#e8eee6}
+.lab-samples h2{font:normal clamp(2.5rem,5vw,5rem)/1.1 Georgia,serif;letter-spacing:-.05em}
+.lab-samples p{margin:1rem 0 2rem}
+.lab-samples div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.lab-samples a{border-top:2px solid #407869;display:grid;align-content:start;gap:.55rem;padding:1.25rem .5rem;color:#1b3733;text-decoration:none}
+.lab-samples a:hover,.lab-samples a:focus{background:#fff}
+.lab-samples strong{font-size:1.45rem}.lab-samples small{text-transform:uppercase;letter-spacing:.065em}.lab-samples span{font-size:.95rem;line-height:1.5}
+</style></head>
 <body>
 <div class="intro" id="intro" role="status" aria-label="Loading portfolio"><div class="intro-panel top"></div><div class="intro-panel bot"></div><div class="intro-stage"><div class="intro-meta"><span>PORTFOLIO / 2026</span><span id="intro-pct">000</span></div><div class="intro-center"><div class="intro-word" id="intro-word" aria-hidden="true"></div><div class="intro-sub" id="intro-sub">AI &amp; DATA SCIENCE · NASHIK, INDIA</div></div><div class="intro-foot"><span class="intro-line"></span><button type="button" id="intro-skip">Skip ↗</button></div></div></div>
 
@@ -94,7 +102,8 @@
 
     <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Full-stack web</span><i>✳</i><em>Applied machine learning</em><i>✳</i><span>Multi-agent systems</span><i>✳</i><em>Data analysis</em><i>✳</i><span>Agri-tech for rural services</span><i>✳</i><em>Rapid prototyping</em><i>✳</i><span>Full-stack web</span><i>✳</i><em>Applied machine learning</em><i>✳</i><span>Multi-agent systems</span><i>✳</i><em>Data analysis</em><i>✳</i><span>Agri-tech for rural services</span><i>✳</i><em>Rapid prototyping</em><i>✳</i></div></div>
 
-    <section class="work-section section-shell" id="work" aria-labelledby="work-title">
+    <section class="lab-samples section-shell" aria-label="Recent projects"><h2>Code and results</h2><p>Available immediately for full-time work and internships. Graduating in April 2027.</p><div><a href="https://github.com/lalit25825/OrbitCover"><small>Computer vision</small><strong>OrbitCover ↗</strong><span>92.81% macro F1 on 4,050 satellite images across 10 classes.</span></a><a href="https://github.com/lalit25825/IntentDesk"><small>Language models</small><strong>IntentDesk ↗</strong><span>77 support intents and a review flag for uncertain predictions.</span></a><a href="https://github.com/lalit25825/SeatRush"><small>C# and ASP.NET Core</small><strong>SeatRush ↗</strong><span>100 clients competed for one seat in an automated integration test.</span></a><a href="https://lalit25825.github.io/RetailPulse/"><small>SQL and Excel</small><strong>RetailPulse ↗</strong><span>Explore sales, credits and repeat purchases across 38 markets.</span></a></div></section>
+<section class="work-section section-shell" id="work" aria-labelledby="work-title">
       <div class="section-heading reveal">
         <div class="section-label"><span class="section-number">01</span><span class="section-kicker">SELECTED WORK / A LIVE ARCHIVE</span></div>
         <div class="section-heading-main"><h2 id="work-title">Ideas, made <em>tangible.</em></h2><p>Some are working prototypes. Some are systems still being shaped. Each starts with <mark>a problem worth understanding</mark>.</p></div>
@@ -103,7 +112,7 @@
 
       <article class="project project-agri reveal" data-project="agritwin">
         <div class="project-visual agri-visual">
-          <div class="visual-top"><span>01 — SYSTEM CONCEPT</span><span>AG / 001</span></div>
+          <div class="visual-top"><span>01 — MULTI-AGENT SYSTEM</span><span>AG / 001</span></div>
           <div class="agri-map" aria-hidden="true">
             <div class="map-orbit map-orbit-a"></div><div class="map-orbit map-orbit-b"></div>
             <svg viewBox="0 0 600 310" class="agri-links"><path d="M82 160 L185 87 L300 148 L420 67 L520 133 M185 87 L191 236 L300 148 L420 245 L520 133 M82 160 L191 236 L300 148 L420 67 M300 148 L420 245"/><path d="M82 160 L300 148 L520 133" class="hot-link"/></svg>
@@ -118,17 +127,17 @@
           <div class="visual-bottom"><span>AGENTS / SHARED STATE</span><span>MODEL ≠ MAGIC</span></div>
         </div>
         <div class="project-copy">
-          <div class="project-meta"><span>01 / AGRICULTURAL SYSTEMS</span><span class="project-status"><i></i> CONCEPT / IN DEVELOPMENT</span></div>
+          <div class="project-meta"><span>01 / AGRICULTURAL SYSTEMS</span><span class="project-status"><i></i> TEAM PROJECT</span></div>
           <h3>Agri<span>Twin</span></h3>
-          <p class="project-lede">A multi-agent digital-twin concept for making India’s fragmented agricultural supply chain more <mark>climate-resilient</mark>.</p>
-          <p class="project-body">Harvest, cold-chain, logistics, market, climate-risk and equity agents are imagined as parts of one decision system, not six isolated dashboards.</p>
+          <p class="project-lede">A digital twin that helps agricultural teams plan <mark>harvests, transport and sales</mark>.</p>
+          <p class="project-body">The coordinator combines input from harvest, climate, market and logistics agents. Six stakeholder roles share a FastAPI and PostgreSQL platform.</p>
           <div class="project-foot"><div class="tag-list"><span>Multi-agent systems</span><span>Digital twins</span><span>Climate resilience</span></div><button class="project-link" data-open-project="agritwin" aria-label="Read the AgriTwin case study">Read the system <span>↗</span></button></div>
         </div>
       </article>
 
       <article class="project project-krishi reveal" data-project="krishiment">
         <div class="project-visual krishi-visual">
-          <div class="visual-top"><span>02 — PLATFORM CONCEPT</span><span>AG / 002</span></div>
+          <div class="visual-top"><span>02 — HIRING PLATFORM</span><span>AG / 002</span></div>
           <div class="market-scene" aria-hidden="true">
             <div class="market-heading"><span>THE RIGHT PEOPLE.</span><span>THE RIGHT FIELD.</span></div>
             <div class="market-lanes">
@@ -138,12 +147,12 @@
             </div>
             <div class="market-bottom"><span>LOCAL KNOWLEDGE / DIGITAL COORDINATION</span><span>↗↗</span></div>
           </div>
-          <div class="visual-bottom"><span>ACCESS / MATCHING / TRUST</span><span>CONCEPT MODEL</span></div>
+          <div class="visual-bottom"><span>ACCESS / MATCHING / TRUST</span><span>SYSTEM MODEL</span></div>
         </div>
         <div class="project-copy">
-          <div class="project-meta"><span>02 / RURAL DIGITAL SERVICES</span><span class="project-status status-concept"><i></i> PRODUCT CONCEPT</span></div>
+          <div class="project-meta"><span>02 / RURAL DIGITAL SERVICES</span><span class="project-status status-concept"><i></i> TEAM PROJECT</span></div>
           <h3>Krishi<span>ment</span></h3>
-          <p class="project-lede">A farmer-first platform concept that connects agricultural work with the people who can do it.</p>
+          <p class="project-lede">A web application where farmers post jobs and workers filter listings and contact farmers.</p>
           <p class="project-body">The interesting engineering problem is coordination: turning fragmented needs, availability and location into something people can actually use.</p>
           <div class="project-foot"><div class="tag-list"><span>Marketplace thinking</span><span>Location-aware flows</span><span>AgriTech</span></div><button class="project-link" data-open-project="krishiment" aria-label="Read the Krishiment case study">Explore the model <span>↗</span></button></div>
         </div>
@@ -156,7 +165,7 @@
           <div class="visual-bottom"><span>FRAME → LANDMARKS → SIGN</span><span>REAL-TIME</span></div>
         </div>
         <div class="project-copy">
-          <div class="project-meta"><span>03 / COMPUTER VISION · SEPT 2025</span><span class="project-status status-built"><i></i> TEAM PROJECT</span></div>
+          <div class="project-meta"><span>03 / COMPUTER VISION · FEB 2026</span><span class="project-status status-built"><i></i> TEAM PROJECT</span></div>
           <h3>ISL <span>Detector</span></h3>
           <p class="project-lede">A real-time system that watches hand gestures through a camera and recognises Indian Sign Language.</p>
           <p class="project-body">Built as a team member: image processing and hand-gesture recognition in Python and OpenCV, with machine learning classifying what the camera sees.</p>
@@ -208,24 +217,24 @@
         <div class="section-label"><span class="section-number">03</span><span class="section-kicker">TECHNICAL SKILLS / THE STACK</span></div>
         <div class="section-heading-main"><h2 id="skills-title">Technical <em>skills.</em></h2><p>The languages, frameworks and tools I use across AI, data and full-stack work.</p></div>
       </div>
-      <div class="stack-list"><div class="stack-row"><div><h3>AI &amp; ML</h3><small><b class="stack-n" data-n="6">06</b> ITEMS</small></div><div class="chips"><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>Generative AI</span><span>Neural networks</span><span>Computer vision</span></div></div><div class="stack-row"><div><h3>Languages</h3><small><b class="stack-n" data-n="5">05</b> ITEMS</small></div><div class="chips"><span>Python</span><span>JavaScript</span><span>C</span><span>C++</span><span>SQL</span></div></div><div class="stack-row"><div><h3>Frameworks &amp; libraries</h3><small><b class="stack-n" data-n="11">11</b> ITEMS</small></div><div class="chips"><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span><span>OpenCV</span><span>Pandas</span><span>NumPy</span><span>FastAPI</span><span>Django</span><span>React</span><span>Node.js</span><span>Express</span></div></div><div class="stack-row"><div><h3>Databases</h3><small><b class="stack-n" data-n="3">03</b> ITEMS</small></div><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span></div></div><div class="stack-row"><div><h3>Tools &amp; platforms</h3><small><b class="stack-n" data-n="5">05</b> ITEMS</small></div><div class="chips"><span>Git</span><span>GitHub</span><span>Docker</span><span>Linux</span><span>VS Code</span></div></div><div class="stack-row"><div><h3>Systems</h3><small><b class="stack-n" data-n="5">05</b> ITEMS</small></div><div class="chips"><span>API design</span><span>Authentication flows</span><span>Data pipelines</span><span>Multi-agent architecture</span><span>Digital twins</span></div></div></div>
+      <div class="stack-list"><div class="stack-row"><div><h3>AI &amp; ML</h3><small><b class="stack-n" data-n="6">06</b> ITEMS</small></div><div class="chips"><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>Generative AI</span><span>Neural networks</span><span>Computer vision</span></div></div><div class="stack-row"><div><h3>Languages</h3><small><b class="stack-n" data-n="7">07</b> ITEMS</small></div><div class="chips"><span>Python</span><span>C#</span><span>Java</span><span>JavaScript</span><span>C</span><span>C++</span><span>SQL</span></div></div><div class="stack-row"><div><h3>Frameworks &amp; libraries</h3><small><b class="stack-n" data-n="11">11</b> ITEMS</small></div><div class="chips"><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span><span>OpenCV</span><span>Pandas</span><span>NumPy</span><span>FastAPI</span><span>Django</span><span>React</span><span>Node.js</span><span>Express</span></div></div><div class="stack-row"><div><h3>Databases</h3><small><b class="stack-n" data-n="3">03</b> ITEMS</small></div><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span></div></div><div class="stack-row"><div><h3>Tools &amp; platforms</h3><small><b class="stack-n" data-n="5">05</b> ITEMS</small></div><div class="chips"><span>Git</span><span>GitHub</span><span>Docker</span><span>Linux</span><span>VS Code</span></div></div><div class="stack-row"><div><h3>Systems</h3><small><b class="stack-n" data-n="5">05</b> ITEMS</small></div><div class="chips"><span>API design</span><span>Authentication flows</span><span>Data pipelines</span><span>Multi-agent architecture</span><span>Digital twins</span></div></div></div>
     </section>
 
     <section class="recognition section-shell" id="wins" aria-labelledby="rec-title"><div class="ghost" data-ghost="-1" aria-hidden="true">PODIUM · PODIUM · PODIUM · PODIUM · PODIUM</div><div class="rec-head"><div><span class="section-kicker">RECOGNITION / 2025 — 2026</span><h2 id="rec-title">Podiums, ranks <em>&amp; wins.</em></h2></div><p class="rec-note">Four results from hackathons and competitions,<br>logged in order of the day they happened.</p></div><div class="rec-grid"><div class="rec-card feature" style="--i:0"><span class="rec-tag">01 — 1ST PLACE</span><b aria-label="1st"><span class="mask" aria-hidden="true"><span class="num">1</span></span><sup aria-hidden="true">st</sup></b><p>Code Relay Competition</p><small>PHOENIX CLUB, KKWIEER · JAN 2025</small></div><div class="rec-card" style="--i:1"><span class="rec-tag">02 — 3RD PLACE</span><b aria-label="3rd"><span class="mask" aria-hidden="true"><span class="num">3</span></span><sup aria-hidden="true">rd</sup></b><p>Project Based Learning Competition</p><small>AI &amp; DS DEPARTMENT, KKWIEER · MAR 2025</small></div><div class="rec-card" style="--i:2"><span class="rec-tag">03 — 5TH RANK · GRAND FINALE</span><b aria-label="5th"><span class="mask" aria-hidden="true"><span class="num">5</span></span><sup aria-hidden="true">th</sup></b><p>Hack The Flame 2025</p><small>GENERATIVE AI · NOV 2025</small></div><div class="rec-card" style="--i:3"><span class="rec-tag">04 — 3RD PLACE</span><b aria-label="3rd"><span class="mask" aria-hidden="true"><span class="num">3</span></span><sup aria-hidden="true">rd</sup></b><p>AI and Innovation Sprints 2026</p><small>IIC KKWIEER · JAN 2026</small></div></div></section>
 
     <section class="resume-section section-shell" id="resume" aria-labelledby="resume-title">
-      <div class="resume-header reveal"><div><div class="section-label"><span class="section-number">04</span><span class="section-kicker">THE ORIGINAL RÉSUMÉ, ONE CLICK</span></div><h2 id="resume-title">Résumé<span class="resume-period">.</span></h2></div><div class="resume-actions"><button type="button" class="button button-light" id="download-resume">Download PDF <span aria-hidden="true">↓</span></button><button type="button" class="button button-light" id="open-resume">Open in new tab <span aria-hidden="true">↗</span></button></div></div>
+      <div class="resume-header reveal"><div><div class="section-label"><span class="section-number">04</span><span class="section-kicker">EDUCATION AND EXPERIENCE</span></div><h2 id="resume-title">Résumé<span class="resume-period">.</span></h2></div><div class="resume-actions"><button type="button" class="button button-light" id="download-resume">Download PDF <span aria-hidden="true">↓</span></button><button type="button" class="button button-light" id="open-resume">Open in new tab <span aria-hidden="true">↗</span></button></div></div>
       <div class="resume-sheet reveal">
         <div class="resume-main">
           <span class="resume-small-label">PROFILE / LP—01</span>
           <h3>Lalit Patil</h3>
           <p class="resume-role">Artificial Intelligence &amp; Data Science student</p>
-          <p class="resume-summary">AI &amp; Data Science undergraduate with strong analytical thinking, problem-solving and teamwork skills, building practical projects with a commitment to continuous learning and meaningful results.</p>
-          <div class="resume-block"><span class="resume-block-label">EXPERIENCE</span><div><h4>Machine Learning &amp; Data Science Intern · Mar – Apr 2026</h4><p>Sumago Infotech Pvt. Ltd. Built an AI image classification system with a 3-stage pipeline (preprocessing, training, evaluation) using Python and OpenCV.</p></div></div><div class="resume-block"><span class="resume-block-label">PROJECTS</span><div><h4>AgriTwin · Team Leader · Ongoing</h4><p>Leading a 6-agent multi-agent platform for agricultural supply-chain management, forecasting and decision support, with a digital-twin system. Python, FastAPI, PostgreSQL.</p><h4>KRISHIMENT · Team Leader · Nov 2024</h4><p>Platform connecting farmers and labourers for job discovery and communication; 3 core workflows in Django, React and MySQL.</p><h4>Indian Sign Language Detector · Team Member · Sept 2025</h4><p>Real-time ISL gesture recognition with Python, OpenCV and machine learning.</p></div></div><div class="resume-block"><span class="resume-block-label">EDUCATION</span><div><h4>B.Tech, Artificial Intelligence &amp; Data Science · CGPA 8.0</h4><p>K. K. Wagh Institute of Engineering Education and Research, Nashik · 2023 –</p><h4>SSC · 96.20%</h4><p>English School Lamkani, Dhule · 2021</p></div></div><div class="resume-block"><span class="resume-block-label">LEADERSHIP</span><div><h4>Team Leader, Smart India Hackathon (Internal Round) · Nov 2024</h4><p>Led the team building KRISHIMENT.</p><h4>CodeAutomata, CSMIT Panvel · Jan 2025</h4><p>Participated in a national-level coding competition.</p></div></div>
+          <p class="resume-summary">Available immediately for internships and full-time roles. I graduate in April 2027 and work with Python, C#, SQL and JavaScript.</p>
+          <div class="resume-block"><span class="resume-block-label">EXPERIENCE</span><div><h4>Machine Learning &amp; Data Science Intern · Mar 2026</h4><p>Sumago Infotech Pvt. Ltd. Built an AI image classification system with a 3-stage pipeline (preprocessing, training, evaluation) using Python and OpenCV.</p></div></div><div class="resume-block"><span class="resume-block-label">PROJECTS</span><div><h4>AgriTwin · Team Leader · Oct 2026</h4><p>Led development of a FastAPI and PostgreSQL platform that coordinates harvest, climate, market and logistics agents.</p><h4>KRISHIMENT · Team Leader · Nov 2025</h4><p>Platform connecting farmers and labourers for job discovery and communication; 3 core workflows in Django, React and MySQL.</p><h4>Indian Sign Language Detector · Team Member · Feb 2026</h4><p>Real-time ISL gesture recognition with Python, OpenCV and machine learning.</p></div></div><div class="resume-block"><span class="resume-block-label">EDUCATION</span><div><h4>B.Tech, Artificial Intelligence &amp; Data Science · CGPA 8.1</h4><p>K. K. Wagh Institute of Engineering Education and Research, Nashik · Expected April 2027</p><h4>SSC · 96.20%</h4><p>English School Lamkani, Dhule · 2021</p></div></div><div class="resume-block"><span class="resume-block-label">LEADERSHIP</span><div><h4>Team Leader, Smart India Hackathon (Internal Round) · Nov 2024</h4><p>Led the team building KRISHIMENT.</p><h4>CodeAutomata, CSMIT Panvel · Jan 2025</h4><p>Participated in a national-level coding competition.</p></div></div>
         </div>
-        <aside class="resume-side"><span class="resume-block-label">AI / ML</span><p>Machine Learning · Deep Learning<br>NLP · Generative AI · Neural networks</p><span class="resume-block-label">LANGUAGES &amp; DATA</span><p>Python · C · C++ · JavaScript<br>MySQL · PostgreSQL · MongoDB</p><span class="resume-block-label">LIBRARIES</span><p>Django · FastAPI · Pandas · NumPy<br>Scikit-learn · OpenCV · Keras · TensorFlow</p><span class="resume-block-label">TOOLS</span><p>Git · GitHub · VS Code · Docker · Linux</p><span class="resume-block-label">CERTIFICATIONS</span><p>GenAI Data Analytics Simulation, Tata iQ · SQL (Advanced), HackerRank · Software Engineering Simulation, JPMorgan · Data Science, ML, DL &amp; NLP Bootcamp, Udemy</p><span class="resume-block-label">BEYOND CODE</span><p>Chess · Cricket · 1st Prize, college dance event · NSS Team Coordinator</p><span class="resume-block-label">BASED IN</span><p>Nashik, India<br>lalitpatil25825@gmail.com</p><div class="resume-stamp">OPEN<br>TO<br>OPPORTUNITIES<span>↗</span></div></aside>
+        <aside class="resume-side"><span class="resume-block-label">AI / ML</span><p>Machine Learning · Deep Learning<br>NLP · Generative AI · Neural networks</p><span class="resume-block-label">LANGUAGES &amp; DATA</span><p>Python · C# · Java · C++ · JavaScript<br>MySQL · PostgreSQL · MongoDB</p><span class="resume-block-label">LIBRARIES</span><p>Django · FastAPI · Pandas · NumPy<br>Scikit-learn · OpenCV · Keras · TensorFlow</p><span class="resume-block-label">TOOLS</span><p>Git · GitHub · VS Code · Docker · Linux</p><span class="resume-block-label">CERTIFICATIONS</span><p>GenAI Data Analytics Simulation, Tata iQ · SQL (Advanced), HackerRank · Software Engineering Simulation, JPMorgan · Data Science, ML, DL &amp; NLP Bootcamp, Udemy</p><span class="resume-block-label">BEYOND CODE</span><p>Chess · Cricket · 1st Prize, college dance event · NSS Team Coordinator</p><span class="resume-block-label">BASED IN</span><p>Nashik, India<br>lalitpatil25825@gmail.com</p><div class="resume-stamp">OPEN<br>TO<br>OPPORTUNITIES<span>↗</span></div></aside>
       </div>
-      <p class="resume-note">The buttons above give you the original PDF résumé, exactly as submitted.</p>
+      <p class="resume-note">Download the résumé for project results, source code links and availability.</p>
     </section>
 
     <section class="cert-section section-shell" id="certificates" aria-labelledby="cert-title"><div class="ghost" data-ghost="1" aria-hidden="true">CERTIFIED · CERTIFIED · CERTIFIED · CERTIFIED</div>
