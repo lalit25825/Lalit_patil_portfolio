@@ -3,46 +3,128 @@ const $ = s => document.querySelector(s);
 const all = s => [...document.querySelectorAll(s)];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const arrow = '<svg aria-hidden="true"><use href="#arrow"/></svg>';
-const projects = [
+const models = [
   {
-    title:'Agri<em>Twin</em>', kind:'Multi-agent AI', when:'Oct 2026 · Team lead', pos:'0% 0%',
-    lead:'A digital twin of an agricultural supply chain.',
-    body:'I led the team building a model that connects harvest timing, cold storage, transport, markets, climate risk and equity through six cooperating agents.',
-    detail:'If a harvest comes early, where can the crop go? A nearby warehouse might be full, or the route to a more distant market might be disrupted. The model brings these decisions together so we can explore the trade-offs.',
-    role:'I connected the HTML, CSS and JavaScript interface to a Python backend built with FastAPI and PostgreSQL.',
-    url:'https://github.com/lalit25825/AgriTwin'
+    "title": "Vision<em>Triage</em>",
+    "repo": "VisionTriage",
+    "demo": "/vision",
+    "kind": "Computer vision",
+    "when": "2026 · Internship extension",
+    "lead": "Which predictions should a human check?",
+    "body": "The classifier reached 91.13% accuracy on 10,000 Fashion-MNIST images. A review rule flagged 1,074 cases and raised accuracy to 95.35% on the remaining images.",
+    "detail": "I compared a ridge classifier with a neural network using pixels and image gradients. The baseline scored 81.15% on the same test set.",
+    "role": "I calibrated prediction sets on 5,000 separate images and exposed the review decision through FastAPI.",
+    "tech": "Python / OpenCV / FastAPI",
+    "color": "#fd643d",
+    "url": "https://github.com/lalit25825/VisionTriage"
   },
   {
-    title:'Krishi<em>ment</em>',kind:'Full-stack web',when:'Nov 2025 · Team lead',pos:'100% 0%',
-    lead:'A local hiring platform for agricultural work.',
-    body:'Farmers can post jobs, and workers can filter nearby listings and contact the farmer. I led the team that built the platform using React, Django and MySQL.',
-    detail:'Farm work often depends on a narrow window of time. Workers need to know where a job is and when it starts before reaching out.',
-    role:'I led development across three core workflows. Farmers post work, local workers search and filter listings, and the two sides get in touch to coordinate the job.'
+    "title": "Intent<em>Desk</em>",
+    "repo": "IntentDesk",
+    "kind": "Natural language processing",
+    "when": "2026",
+    "lead": "Route a banking question to the right team.",
+    "body": "Combining MiniLM embeddings with TF-IDF improved macro F1 from 88.45% to 93.46% across 77 banking intents.",
+    "detail": "Short banking messages can use different words for the same problem. I paired semantic embeddings with features that preserve exact terms.",
+    "role": "I trained a linear SVM on the combined features and evaluated it on 3,080 BANKING77 test messages.",
+    "tech": "MiniLM / TF-IDF / SVM",
+    "color": "#b4adff",
+    "url": "https://github.com/lalit25825/IntentDesk"
   },
   {
-    title:'Indian Sign<br>Language <em>Detector</em>',kind:'Computer vision',when:'Feb 2026 · Team member',pos:'0% 100%',
-    lead:'Recognizing hand gestures in real time.',
-    body:'Our team combined camera input, OpenCV and machine learning to identify Indian Sign Language gestures as the user signs.',
-    detail:'Each frame contains more than a gesture. We needed a way to separate the hand from the surrounding image and represent its position for classification.',
-    role:'I worked with my team on image processing and gesture recognition in Python. OpenCV processes camera frames before a machine learning model classifies the gesture.'
+    "title": "Orbit<em>Cover</em>",
+    "repo": "OrbitCover",
+    "kind": "Satellite imagery",
+    "when": "2026",
+    "lead": "Identify land use from satellite images.",
+    "body": "A ResNet-18 feature extractor and logistic regression scored 92.81% macro F1 on 4,050 held-out EuroSAT images.",
+    "detail": "EuroSAT contains 27,000 satellite images across ten land-cover classes. My Extra Trees baseline reached 77.56% macro F1.",
+    "role": "I froze the ResNet-18 weights and tuned regularization on a separate validation set before testing the classifier.",
+    "tech": "ResNet-18 / Logistic regression",
+    "color": "#aed6bb",
+    "url": "https://github.com/lalit25825/OrbitCover"
   },
   {
-    title:'Java<em>Forge</em>',kind:'Compiler design',when:'Nov 2024 · Developer',java:true,
-    lead:'A Java compiler that generates JVM bytecode.',
-    body:'I built a compiler and checked its output at two levels, inspecting class files and running programs on the Java Virtual Machine.',
-    detail:'A program can compile successfully and still produce the wrong result. I wanted to see how source code turns into the instructions the JVM actually executes.',
-    role:'I inspected bytecode instructions and constant pool entries in the generated .class files. I then ran the programs and compared the results with the expected output.'
+    "title": "Indian Sign Language <em>Detector</em>",
+    "kind": "Computer vision",
+    "when": "Feb 2026 · Team member",
+    "pos": "0% 100%",
+    "lead": "Recognizing hand gestures in real time.",
+    "body": "Our team combined camera input, OpenCV and machine learning to identify Indian Sign Language gestures as the user signs.",
+    "detail": "Each frame contains more than a gesture. We needed a way to separate the hand from the surrounding image and represent its position for classification.",
+    "role": "I worked with my team on image processing and gesture recognition in Python. OpenCV processes camera frames before a machine learning model classifies the gesture.",
+    "tech": "Python / OpenCV"
   },
   {
-    title:'Weather <em>to Value</em>',kind:'Machine learning',when:'Model experiment',pos:'100% 100%',
-    lead:'How much can rainfall tell us about crop prices?',
-    body:'I tested a simple linear regression model in Python with rainfall as the input and crop price as the target.',
-    detail:'Prices reflect more than the weather. This was a small experiment to see which parts of a market a single variable can explain.',
-    role:'I compared observed prices with the fitted line to look for gaps between predictions and real observations. Those gaps are a starting point for testing other inputs, such as supply and demand.'
+    "title": "Weather <em>to Value</em>",
+    "kind": "Machine learning",
+    "when": "Model experiment",
+    "pos": "100% 100%",
+    "lead": "How much can rainfall tell us about crop prices?",
+    "body": "I tested a simple linear regression model in Python with rainfall as the input and crop price as the target.",
+    "detail": "Prices reflect more than the weather. This was a small experiment to see which parts of a market a single variable can explain.",
+    "role": "I compared observed prices with the fitted line to look for gaps between predictions and real observations. Those gaps are a starting point for testing other inputs, such as supply and demand."
   }
 ];
+const apps = [
+  {
+    "title": "Agri<em>Twin</em>",
+    "kind": "Multi-agent AI",
+    "when": "2026 · Team lead",
+    "pos": "0% 0%",
+    "lead": "A digital twin of an agricultural supply chain.",
+    "body": "I led a team connecting harvest, climate, pricing and logistics agents. Across 1,353 simulations, our planner improved modeled net proceeds by 0.75% over a greedy allocation.",
+    "detail": "If a harvest comes early, where can the crop go? A nearby warehouse might be full, or the route to a more distant market might be disrupted. The model brings these decisions together so we can explore the trade-offs.",
+    "role": "I connected the web interface to FastAPI and PostgreSQL. We used linear programming to plan shipments against 18,367 historical prices.",
+    "url": "https://github.com/lalit25825/AgriTwin",
+    "repo": "AgriTwin",
+    "demo": "/dispatch",
+    "tech": "FastAPI / PostgreSQL / Multi-agent AI"
+  },
+  {
+    "title": "Seat<em>Rush</em>",
+    "repo": "SeatRush",
+    "kind": "Backend engineering",
+    "when": "Developer",
+    "lead": "What happens when 100 people book the last seat?",
+    "body": "A 72-seat booking app lets you run a race for one test seat and see which requests succeed.",
+    "detail": "A second reservation can slip through if two requests read the same seat as available. The demo isolates that race from normal bookings.",
+    "role": "I built the reservation API and SQLite storage with .NET 10 and added a repeatable race so the result can be inspected locally.",
+    "tech": "C# / .NET 10 / SQLite",
+    "color": "#9ab7e5",
+    "url": "https://github.com/lalit25825/SeatRush"
+  },
+  {
+    "title": "Krishi<em>ment</em>",
+    "kind": "Full-stack web",
+    "when": "Nov 2025 · Team lead",
+    "pos": "100% 0%",
+    "lead": "Plan farm crews around worker availability.",
+    "body": "The scheduling tool compares two assignment policies across 20,000 simulated shifts while respecting capacity and eligibility rules.",
+    "detail": "Farm work often depends on a narrow window of time. Workers need to know where a job is and when it starts before reaching out.",
+    "role": "I led the hiring platform team and extended the workflow with a Django crew planner to compare how workers are assigned.",
+    "repo": "KRISHIMENT",
+    "color": "#bbce86",
+    "tech": "Django / Python",
+    "url": "https://github.com/lalit25825/KRISHIMENT"
+  },
+  {
+    "title": "Java<em>Forge</em>",
+    "kind": "Compiler design",
+    "when": "Nov 2024 · Developer",
+    "java": true,
+    "lead": "Compile expressions into JVM bytecode.",
+    "body": "I implemented constant folding and checked generated code against a reference evaluator in 10,000 differential checks.",
+    "detail": "A program can compile successfully and still produce the wrong result. I wanted to see how source code turns into the instructions the JVM actually executes.",
+    "role": "I inspected bytecode instructions and constant pool entries in the generated .class files. I then ran the programs and compared the results with the expected output.",
+    "repo": "JavaForge",
+    "tech": "Java / JDK 24 / JVM",
+    "url": "https://github.com/lalit25825/JavaForge"
+  }
+];
+const projects = [...models,...apps];
 const stack = [
-  'Python|JavaScript|Java|SQL|C++|C|React|Django|FastAPI|Flask|Node.js|Express|HTML5|CSS3',
+  'Python|JavaScript|Java|C#|.NET|SQL|C++|C|React|Django|FastAPI|Flask|Node.js|Express|HTML5|CSS3',
   'Machine learning|TensorFlow|Keras|OpenCV|Scikit-learn|Generative AI|NLP|Computer vision|Multi-agent systems|Digital twins',
   'PostgreSQL|Pandas|MySQL|NumPy|MongoDB|Tableau|Power BI|Docker|Git|GitHub|Linux|VS Code|REST APIs'
 ];
@@ -51,13 +133,19 @@ $('#stack').innerHTML = stack.map(line => {
   return '<div class="track"><div>'+row+'</div><div aria-hidden="true">'+row+'</div></div>';
 }).join('');
 const label = i => '0'+(i+1)+' &nbsp; / &nbsp; '+projects[i].kind;
-$('#works').innerHTML = projects.map((p,i)=>`
-  <article class="work reveal">
-    <button class="preview ${p.java?'java':''}" style="--pos:${p.pos||'center'}" aria-label="Open project ${i+1} details" data-work="${i}"><small>Concept preview</small></button>
-    <div><div class="label">${label(i)}</div><h3>${p.title}</h3><p class="lead">${p.lead}</p><p>${p.body}</p>
-    <button class="more" data-work="${i}">Project details ${arrow}</button></div>
-  </article>`).join('');
-
+const demoLink = p => p.demo ? `<a class="btn hot" href="${p.demo}">${p.demo==='/vision'?'Explore results':'Try planner'} ${arrow}</a>` : '';
+function projectCard(p,i) {
+  const name=p.title.replace(/<[^>]+>/g,'');
+  const artwork=p.color ? `<img loading="lazy" src="assets/${p.repo}.png" alt="">` : '<small>Concept preview</small>';
+  return `<article class="piece reveal ${p.tech?'':'compact'}">
+    <button class="preview ${p.java?'java':''}" style="--pos:${p.pos||'center'};${p.color?'background:'+p.color:''}" aria-label="View ${name} details" data-work="${i}">${artwork}</button>
+    <div class="caption"><div class="label">${p.tech||p.kind}</div>
+    <h3>${p.title}</h3><p>${p.body}</p>
+    <div class="actions"><button class="more" data-work="${i}" aria-label="Read about ${name}">Details ${arrow}</button>
+    ${p.url?`<a class="more" href="${p.url}" target="_blank" rel="noopener" aria-label="${name} GitHub">GitHub ${arrow}</a>`:''}${demoLink(p)}</div></div>
+  </article>`;
+}
+projects.forEach((p,i)=>$(i<models.length?'#models':'#apps').insertAdjacentHTML('beforeend',projectCard(p,i)));
 const modal=$('#modal');
 function show(content){
   $('#content').innerHTML=content;
@@ -68,8 +156,8 @@ function show(content){
 function openWork(i){
   const p=projects[i];
   show(`<div class="label">${label(i)}</div><h2 id="dialogTitle">${p.title}</h2><small>${p.when}</small>
-    <p>${p.detail}</p><h3>My contribution</h3><p>${p.role}</p>
-    <div class="actions">${p.url?'<a class="btn hot" href="'+p.url+'" rel="noopener" target="_blank">GitHub '+arrow+'</a>':''}
+    <p>${p.body}</p><p>${p.detail}</p><h3>My contribution</h3><p>${p.role}</p>
+    <div class="actions">${demoLink(p)}${p.url?'<a class="btn hot" href="'+p.url+'" rel="noopener" target="_blank">GitHub '+arrow+'</a>':''}
     <button class="btn" id="next">Next project →</button></div>`);
   $('#next').onclick=()=>openWork((i+1)%projects.length);
 }

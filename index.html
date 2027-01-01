@@ -9,8 +9,9 @@
   <link rel="icon" href="assets/favicon.svg?v=232273f327f0">
   <link rel="preload" href="assets/portrait.webp" as="image">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
   <script defer src="points.js"></script>
-  <script defer src="main.js"></script>
+  <script defer src="main.js?v=gallery1"></script>
   <script defer src="play.js"></script>
 </head>
 <body>
@@ -27,8 +28,9 @@
     <nav id="nav" aria-label="Main">
       <a href="#home" aria-current="location">Home</a>
       <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
+      <a href="#projects">AI/ML</a>
+      <a href="#software">Software</a>
+      <a href="#services">Skills</a>
       <a href="#play">Play</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -50,18 +52,26 @@
     </section>
     <section id="about">
       <div class="wrap bio reveal">
-        <div><div class="label">About me</div><h2 class="chrome">Intro</h2></div>
+        <div><div class="label">About me</div><h2 class="chrome">Intro</h2><div class="jump"><a href="#projects">AI/ML projects ↘</a><a href="#software">Software development ↘</a></div></div>
         <div class="story">
           <p>I’m <strong>Lalit Patil</strong>, an AI &amp; Data Science student at K. K. Wagh Institute in Nashik. I build software that helps people make decisions, from matching farmers with local workers to planning a harvest around changing weather.</p>
-          <p>At Sumago Infotech, I built an image classification pipeline using Python and OpenCV. I also led AgriTwin, where we explored how six AI agents could work together across an agricultural supply chain.</p>
+          <p>At Sumago Infotech, I built an image classification pipeline using Python and OpenCV. I also led AgriTwin, where we explored how specialist AI agents could work together across an agricultural supply chain.</p>
           <div class="actions"><a class="btn" href="assets/Lalit_Patil_Resume.pdf?v=eede70ef1c1c" target="_blank" rel="noopener">Résumé <svg><use href="#arrow"/></svg></a><button class="btn" id="credentials">Awards &amp; certificates <svg><use href="#arrow"/></svg></button></div>
         </div>
       </div>
       <div class="wrap label">The stack</div>
       <div id="stack" aria-label="Technical skills"></div>
     </section>
+    <section id="projects" class="wrap">
+      <div class="reveal"><div class="label">01 / Selected projects</div><h2>AI <em>&amp;</em> Machine Learning</h2></div>
+      <div class="gallery" id="models"></div>
+    </section>
+    <section id="software"><div class="wrap">
+      <div class="reveal"><div class="label">02 / Selected projects</div><h2>Software <em>Development</em></h2></div>
+      <div class="gallery" id="apps"></div>
+    </div></section>
     <section id="services">
-      <div class="wrap reveal"><h2 class="chrome">What I<br>can do</h2></div>
+      <div class="wrap reveal"><h2 class="chrome">How I work</h2></div>
       <div class="services">
         <details><summary>Multi-agent systems <br>&amp; digital twins</summary><p>I model how decisions interact. In AgriTwin, a change in harvest timing can affect storage capacity, delivery routes and the prices farmers receive.</p></details>
         <details><summary>Machine learning <br>&amp; data analysis</summary><p>I use Python, Pandas and scikit-learn to clean datasets, test hypotheses and compare predictions with observations. My crop-price experiment explores the limits of rainfall as a single predictor.</p></details>
@@ -69,10 +79,6 @@
         <details><summary>Full-stack web <br>development</summary><p>I connect React interfaces to Django or FastAPI services and SQL databases. For Krishiment, our team focused on how farmers post jobs and workers find nearby opportunities.</p></details>
         <details><summary>API design <br>&amp; data pipelines</summary><p>I design how data moves from an input to a model and back to a user. I work with Python, FastAPI, PostgreSQL, Git and Docker.</p></details>
       </div>
-    </section>
-    <section id="projects" class="wrap">
-      <div class="reveal"><div class="label">Selected projects</div><h2>Featured<br>engineering</h2></div>
-      <div id="works"></div>
     </section>
     <section id="play" class="wrap">
       <div class="reveal">
