@@ -9,9 +9,10 @@
   <link rel="icon" href="assets/favicon.svg?v=232273f327f0">
   <link rel="preload" href="assets/portrait.webp" as="image">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="gallery.css?v=orbit">
   <script defer src="points.js"></script>
-  <script defer src="main.js?v=gallery1"></script>
+  <script defer src="main.js?v=orbit"></script>
+  <script defer src="motion.js"></script>
   <script defer src="play.js"></script>
 </head>
 <body>
@@ -52,25 +53,30 @@
     </section>
     <section id="about">
       <div class="wrap bio reveal">
-        <div><div class="label">About me</div><h2 class="chrome">Intro</h2><div class="jump"><a href="#projects">AI/ML projects ↘</a><a href="#software">Software development ↘</a></div></div>
-        <div class="story">
+        <div class="sculpt"><canvas data-form="knot" aria-hidden="true"></canvas><h2 class="chrome">About</h2></div>
+        <div class="story"><div class="label">About me / Nashik, India</div>
           <p>I’m <strong>Lalit Patil</strong>, an AI &amp; Data Science student at K. K. Wagh Institute in Nashik. I build software that helps people make decisions, from matching farmers with local workers to planning a harvest around changing weather.</p>
           <p>At Sumago Infotech, I built an image classification pipeline using Python and OpenCV. I also led AgriTwin, where we explored how specialist AI agents could work together across an agricultural supply chain.</p>
           <div class="actions"><a class="btn" href="assets/Lalit_Patil_Resume.pdf?v=eede70ef1c1c" target="_blank" rel="noopener">Résumé <svg><use href="#arrow"/></svg></a><button class="btn" id="credentials">Awards &amp; certificates <svg><use href="#arrow"/></svg></button></div>
         </div>
       </div>
-      <div class="wrap label">The stack</div>
-      <div id="stack" aria-label="Technical skills"></div>
     </section>
-    <section id="projects" class="wrap">
-      <div class="reveal"><div class="label">01 / Selected projects</div><h2>AI <em>&amp;</em> Machine Learning</h2></div>
-      <div class="gallery" id="models"></div>
+    <section id="projects" class="chapter">
+      <div class="scene"><canvas data-form="iris" aria-hidden="true"></canvas>
+        <div class="wrap"><div class="label">01 / Selected projects</div>
+        <h2><span class="chrome">AI &amp; ML</span><em>Machine learning</em></h2></div>
+      </div>
+      <div class="wrap deck" id="models"></div>
     </section>
-    <section id="software"><div class="wrap">
-      <div class="reveal"><div class="label">02 / Selected projects</div><h2>Software <em>Development</em></h2></div>
-      <div class="gallery" id="apps"></div>
-    </div></section>
+    <section id="software" class="chapter">
+      <div class="scene"><canvas data-form="chip" aria-hidden="true"></canvas>
+        <div class="wrap"><div class="label">02 / Selected projects</div>
+        <h2><span class="chrome">Software</span><em>Development</em></h2></div>
+      </div>
+      <div class="wrap deck" id="apps"></div>
+    </section>
     <section id="services">
+      <div id="stack" aria-label="Technical skills"></div>
       <div class="wrap reveal"><h2 class="chrome">How I work</h2></div>
       <div class="services">
         <details><summary>Multi-agent systems <br>&amp; digital twins</summary><p>I model how decisions interact. In AgriTwin, a change in harvest timing can affect storage capacity, delivery routes and the prices farmers receive.</p></details>
@@ -83,7 +89,7 @@
     <section id="play" class="wrap">
       <div class="reveal">
         <div class="label">Interactive arcade</div>
-        <h2>Break it if you can</h2>
+        <h2 class="chrome">Break it if you can</h2>
         <p>Clear the letters with the ball. Move the paddle with your mouse, touch or arrow keys.</p>
       </div>
       <div id="arcade">
@@ -92,7 +98,7 @@
         <div class="controls"><span role="status" id="status">Ready to play?</span><button id="start">Start game</button></div>
       </div>
     </section>
-    <section id="contact">
+    <section id="contact"><canvas data-form="wave" aria-hidden="true"></canvas>
       <div class="wrap contact-layout reveal">
         <div>
           <div class="label">Open to opportunities</div>

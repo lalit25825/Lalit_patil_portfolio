@@ -137,7 +137,7 @@ const demoLink = p => p.demo ? `<a class="btn hot" href="${p.demo}">${p.demo==='
 function projectCard(p,i) {
   const name=p.title.replace(/<[^>]+>/g,'');
   const artwork=p.color ? `<img loading="lazy" src="assets/${p.repo}.png" alt="">` : '<small>Concept preview</small>';
-  return `<article class="piece reveal ${p.tech?'':'compact'}">
+  return `<article class="piece ${p.tech?'':'compact'}">
     <button class="preview ${p.java?'java':''}" style="--pos:${p.pos||'center'};${p.color?'background:'+p.color:''}" aria-label="View ${name} details" data-work="${i}">${artwork}</button>
     <div class="caption"><div class="label">${p.tech||p.kind}</div>
     <h3>${p.title}</h3><p>${p.body}</p>
@@ -145,7 +145,39 @@ function projectCard(p,i) {
     ${p.url?`<a class="more" href="${p.url}" target="_blank" rel="noopener" aria-label="${name} GitHub">GitHub ${arrow}</a>`:''}${demoLink(p)}</div></div>
   </article>`;
 }
-projects.forEach((p,i)=>$(i<models.length?'#models':'#apps').insertAdjacentHTML('beforeend',projectCard(p,i)));
+function mountDeck(root,items,offset){
+  root.innerHTML='<div class="picker">'+items.map((p,i)=>`<button aria-controls="panel-${i+offset}"><small>0${i+1}</small><span>${p.title.replace(/<[^>]+>/g,'')}</span>${arrow}</button>`).join('')+'</div><div class="stage" aria-live="polite">'+items.map((p,i)=>projectCard(p,i+offset)).join('')+'</div>';
+  const buttons=[...root.querySelectorAll('.picker button')], panels=[...root.querySelectorAll('article')];
+  let current=0,start;
+  function select(n){
+    current=(n+items.length)%items.length;
+    panels.forEach((panel,i)=>{
+      panel.id='panel-'+(i+offset);
+      panel.hidden=i!==current;
+      buttons[i].setAttribute('aria-pressed',i===current);
+    });
+    const row=buttons[current].parentElement;
+    row.scrollLeft=buttons[current].offsetLeft;
+  }
+  buttons.forEach((button,i)=>{
+    button.onclick=()=>select(i);
+    button.onkeydown=e=>{
+      if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;
+      e.preventDefault();select(i+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1));buttons[current].focus();
+    }
+  });
+  const stage=root.querySelector('.stage');
+  stage.ontouchstart=e=>start=e.touches[0];
+  stage.ontouchend=e=>{
+    if(!start)return;
+    const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+    if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.6)select(current-Math.sign(dx));
+    start=null;
+  };
+  select(0);
+}
+mountDeck($('#models'),models,0);
+mountDeck($('#apps'),apps,models.length);
 const modal=$('#modal');
 function show(content){
   $('#content').innerHTML=content;
